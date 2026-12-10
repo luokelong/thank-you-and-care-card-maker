@@ -1,0 +1,8 @@
+{
+  "name": "Small Business Thank-You & Care Card Sheet Maker",
+  "description": "Offline-ready 100% vector multi-up thank-you and care card sheet maker with pure SVG QR codes, crop marks, and Free/Pro themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
